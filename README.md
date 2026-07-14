@@ -1,2 +1,15 @@
-# virtual-airbrush
-An interactive virtual painting tool built using Python, OpenCV, and MediaPipe.
+# Virtual Airbrush Pro 🎨
+
+An AI-powered computer vision project that lets you paint in mid-air using your webcam! Built with Python, OpenCV, and MediaPipe.
+
+## 🚀 Features
+- **7 Vibrant Colors:** Swap colors by hovering your fingers over the top UI.
+- **3 Brush Sizes:** Choose between Small, Medium, and Large brushes.
+- **Air Hover Mode:** Raise both your index and middle fingers to move around without drawing.
+- **Easy Reset & Save:** Press `c` to clear the canvas, and `s` to save your artwork as a PNG and 'q' to close the window. 
+
+## 🛠️ Setup Instructions
+1. Clone or download this repository.
+2. Install the required libraries:
+   ```bash
+   pip install opencv-python mediapipe==0.10.14 numpy
